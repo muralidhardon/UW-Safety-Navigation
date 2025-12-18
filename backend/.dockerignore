@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+safety_app.db
+Dockerfile.save
+
