@@ -11,6 +11,10 @@ CORS(app, resources={r"/api/*": {"origins": "*"}},
      methods=["GET", "POST", "OPTIONS"],
      allow_headers=["Content-Type"])
 
+@app.route("/")
+def root():
+    return "ok", 200
+
 # SQLite database (creates file automatically, no setup needed)
 DATABASE_PATH = os.path.join(os.path.dirname(__file__), 'safety_app.db')
 engine = create_engine(f'sqlite:///{DATABASE_PATH}')
